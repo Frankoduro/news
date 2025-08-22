@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(image.web.jpg.jpg); /* fallback color */
+}
+
+.container{
+    display: flex;
+    width: 900px;
+    height: 600px;
+    box-shadow: 0 0 15px rgba(0,0,0,0,3);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* left */
+.left{
+    flex: 1;
+    background: url(image.JPG.jpg);
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left p{
+    font-size: 1.2em;
+}
+
+.left h1{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* right */
+.right{
+    flex: 1;
+    background: white;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.signup{
+    width: 100%;
+    max-width: 320px;
+}
+
+.signup h2{
+    margin-bottom: 20px;
+    font-size: 2em;
+    text-align: center;
+}
+
+.signup input[type="text"],
+.signup input[type="email"],
+.signup input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid#ccc;
+    border-radius: 6px;
+}
+
+.terms{
+    font-size: 0.9em;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.terms input{
+    margin-right: 8px;
+}
+
+.join{
+    width: 100%;
+    background: #000;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.or{
+    text-align: center;
+    margin: 10px 0;
+    color: rgb(37, 27, 27);
+}
+
+.google-btn, .apple-btn{
+    width: 100%;
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.apple-btn{
+    background: rgb(48, 46, 46);
+    color: white;
+}
+
+.google-btn{
+    background: rgb(71, 71, 175);
+    color: white;
+}
